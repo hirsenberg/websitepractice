@@ -1,0 +1,40 @@
+:root { color-scheme: light; background: #b77f63; color: #543626; font-family: Georgia, "PingFang SC", "Microsoft YaHei", serif; }
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* Stable small viewport: toolbar changes do not rescale the game after a tap. */
+body { height: 100%; height: 100svh; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); overscroll-behavior: none; }
+/* manipulation suppresses double-tap zoom here while retaining pinch zoom. */
+#viewport { width: 100%; height: 100%; position: relative; overflow: hidden; touch-action: manipulation; }
+#artboard { position: absolute; width: 393px; height: 852px; overflow: hidden; background: #fff; transform-origin: top left; }
+.layer { position: absolute; margin: 0; padding: 0; border: 0; background: transparent; pointer-events: none; }
+.layer img { position: absolute; display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; pointer-events: none; user-select: none; }
+.layer svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.copy { display: flex; white-space: pre-wrap; overflow-wrap: anywhere; }
+.copy-content { width: 100%; }
+button.layer { pointer-events: auto; cursor: pointer; font: inherit; color: inherit; text-align: inherit; touch-action: manipulation; -webkit-tap-highlight-color: transparent; appearance: none; }
+button.layer:focus-visible { outline: 3px solid #543626; outline-offset: 2px; }
+button.layer:active { filter: brightness(.96); }
+noscript { position: fixed; bottom: 10px; left: 10px; background: #fff0ce; }
+
+/* One label component for START, dialogue choices and back buttons. */
+.option-copy { inset: 0; width: 100%; height: 100%; display: flex; align-items: center !important; justify-content: center; text-align: center !important; line-height: 1.2 !important; padding: 0; box-sizing: border-box; }
+.option-copy .copy-content { width: 100%; text-align: center; }
+.option-text-button { align-items: center !important; justify-content: center; text-align: center !important; line-height: 1.2 !important; padding: 0; }
+
+/* Temporary GIF status occupies only the existing illustration rectangle. */
+.gif-loading { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 12px; background: #fff0ce; border: 3px solid #835541; color: #543626; font: 16px/1.4 "PingFang SC", "Microsoft YaHei", sans-serif; pointer-events: auto; }
+.gif-loading progress { width: 90%; height: 16px; accent-color: #a16c46; border: 2px solid #835541; background: #f9e4bb; }
+.gif-loading progress::-webkit-progress-bar { background: #f9e4bb; }
+.gif-loading progress::-webkit-progress-value { background: #a16c46; }
+.gif-loading progress:indeterminate { background: repeating-linear-gradient(90deg, #f9e4bb 0 12px, #b58257 12px 24px); background-size: 48px 100%; animation: gif-progress 1s linear infinite; }
+@keyframes gif-progress { to { background-position: 48px 0; } }
+.gif-bytes { font-size: 12px; text-align: center; }
+.gif-retry { min-width: 90px; min-height: 44px; border: 2px solid #835541; background: #ffe7bd; color: #543626; font: inherit; touch-action: manipulation; }
+.gif-loading [hidden], button.layer[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) { .gif-loading progress:indeterminate { animation: none; } }
+
+#boot { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 20px; padding: 24px; background: #b77f63; color: #543626; text-align: center; }
+#boot-message { padding: 22px; margin: 0; background: #ffe7bd; border: 4px solid #835541; font-size: 20px; line-height: 1.5; }
+#boot-progress { width: min(240px, 80%); height: 18px; border: 3px solid #835541; accent-color: #835541; }
+#boot-start, #boot-retry { font: inherit; color: #543626; background: #ffe7bd; border: 3px solid #835541; min-width: 120px; min-height: 48px; padding: 12px 24px; text-decoration: none; touch-action: manipulation; }
+#boot[hidden], #artboard[hidden], #boot [hidden] { display: none !important; }

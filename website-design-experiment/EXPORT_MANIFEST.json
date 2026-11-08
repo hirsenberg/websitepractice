@@ -1,0 +1,222 @@
+{
+  "name": "website-design-experiment",
+  "exported_at": "2026-11-08T22:09:25.706708+08:00",
+  "scope": "standalone frontend only",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 105,
+      "sha256": "a1cc0261434a168c3cba2b2cbf457a33cb55b00a8d5c2fcd3ed5d16217c86d4d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2431,
+      "sha256": "95165042e1ec0acb22fc7bc8b0a57fe5b9fc101a3d8a3e52b2f0c8a50caaa2c9"
+    },
+    {
+      "path": "assets/bedroom.8fddc939433c8981.webp",
+      "bytes": 888238,
+      "sha256": "8fddc939433c8981e29a31b7e8b4d5c32b7846d97af5dcfc604f36fb0e8950ad"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_001.png",
+      "bytes": 197738,
+      "sha256": "815bade17c352e66b9c40e2fda7bcb5a827cbd091afe3bdba0fe0909f2fe050e"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_002.png",
+      "bytes": 190175,
+      "sha256": "b828469acd3e05b420286f33221f0ffde33d75175c9fd2324951f5e9ef577b5c"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_003.png",
+      "bytes": 193948,
+      "sha256": "ff00aac08517a9e72367de96200b072dd82868e8ac6d5f57bab6d58472925727"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_004.png",
+      "bytes": 185157,
+      "sha256": "2d9b8adbda43dd411cb904c7e51fe952a794e51ab67fa80e69c459f7df76abee"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_005.png",
+      "bytes": 183046,
+      "sha256": "f29b0281c448978d03074494dd65fb3b1103e4aa680799a48bf0f396eee5fccb"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_006.png",
+      "bytes": 179552,
+      "sha256": "7ddf3c8300c0921ac4cb6eb7947a770386b50d342f0fa7769d679c404944d343"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_007.png",
+      "bytes": 179856,
+      "sha256": "f6e53375818d102cf152e934dec26fef71b528328cb94b34985003708bd15036"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_008.png",
+      "bytes": 187284,
+      "sha256": "c6e2f64ea01f81ed66c7e1f0017a8c778992911fb51814e11b027ddcc3c5824c"
+    },
+    {
+      "path": "assets/dog/expressions/v1/dog_009.png",
+      "bytes": 176953,
+      "sha256": "087d953477173d17b336c8401136ebc7bcc3c22acd50742df41d06128916b6ef"
+    },
+    {
+      "path": "assets/dog/expressions/v1/manifest.json",
+      "bytes": 3170,
+      "sha256": "0196ed8a53e1f9e251235e0ff1ad931265006fd98221ddbbfc879e7cbd496f79"
+    },
+    {
+      "path": "assets/dog/expressions.js",
+      "bytes": 1943,
+      "sha256": "2b7a9c141a12f89d5542606b7ed1c058b774be941d30fb4cea0f7e5e47f00820"
+    },
+    {
+      "path": "assets/dog-sheet.png",
+      "bytes": 297,
+      "sha256": "c83557223cb06a5d92fb30619211a01a038d833ae7f36c5c5275ce9c0fc2be49"
+    },
+    {
+      "path": "assets/garden.png",
+      "bytes": 1415146,
+      "sha256": "f362c2617837df1bd1b889a28e363d3095b380ece177dee5b1cac398306f7c57"
+    },
+    {
+      "path": "assets/penpot/0c33d264e43481bc.png",
+      "bytes": 1166180,
+      "sha256": "0c33d264e43481bc8587754bfdf8b68ad2a08e2f9659bcc527ca81fa52e7ca82"
+    },
+    {
+      "path": "assets/penpot/0e8f7e6801f88c71.webp",
+      "bytes": 886536,
+      "sha256": "0e8f7e6801f88c7126ac61e5254848d5fd03ca7070a0e49c96900cd9d889ff16"
+    },
+    {
+      "path": "assets/penpot/227d76dcfe490f99.js",
+      "bytes": 17610,
+      "sha256": "227d76dcfe490f99a90b1f31dac50d169812f2ed15c667e4353395ebba0cb92c"
+    },
+    {
+      "path": "assets/penpot/24547250f8581541.png",
+      "bytes": 650834,
+      "sha256": "24547250f858154121f8659c53915fcd43073699eef5a4a912fa8a14d5488e7e"
+    },
+    {
+      "path": "assets/penpot/360b9759eb1d8f25.gif",
+      "bytes": 412844,
+      "sha256": "360b9759eb1d8f252cac8c9725aaffeb9f18a3b80da0af844fc590342cdfb7b8"
+    },
+    {
+      "path": "assets/penpot/3ccf7e64b206e7ec.png",
+      "bytes": 426299,
+      "sha256": "3ccf7e64b206e7ecf4ad674ad87d79c696145e8848bb8b4ad5bc09da58b7ec66"
+    },
+    {
+      "path": "assets/penpot/52adeca33152b7b7.png",
+      "bytes": 976922,
+      "sha256": "52adeca33152b7b783aa7a64f0fb6918af5152d715011e1548cd357116b17327"
+    },
+    {
+      "path": "assets/penpot/5c96bb903ec6d51c.css",
+      "bytes": 4288,
+      "sha256": "5c96bb903ec6d51c1743df5aa24bccfabfec7fb222914910864b5376e0d8fdcb"
+    },
+    {
+      "path": "assets/penpot/5e3162dfb37c7b80.png",
+      "bytes": 936110,
+      "sha256": "5e3162dfb37c7b80273e6b4f1fe6d29c5cb60cde970a8f026d59a88a89248a21"
+    },
+    {
+      "path": "assets/penpot/60d45bec9bd11102.png",
+      "bytes": 1060201,
+      "sha256": "60d45bec9bd11102185c045a47e750e819a93350fc65e1a86cc6909309da0ca4"
+    },
+    {
+      "path": "assets/penpot/66856956e4198448.js",
+      "bytes": 17510,
+      "sha256": "66856956e4198448cc21e5a77a21d1257aaf2ec5bf2d6743e8fb92ffeef7d57c"
+    },
+    {
+      "path": "assets/penpot/6cba65f8299e5005.png",
+      "bytes": 1359290,
+      "sha256": "6cba65f8299e5005b13c76cc321e99023ddfaad70218633a6bdd332e217a7363"
+    },
+    {
+      "path": "assets/penpot/75ea647dbe8c1cff.png",
+      "bytes": 794914,
+      "sha256": "75ea647dbe8c1cff5c0381d7471ca44581e1f00c457cca3e082cc6a85b4d44a4"
+    },
+    {
+      "path": "assets/penpot/875d859f5184daf9.png",
+      "bytes": 1321735,
+      "sha256": "875d859f5184daf95f5f54c1fb777bf2292b817e7730a4d2d446c4ebc89d8f69"
+    },
+    {
+      "path": "assets/penpot/8cf43e0eb041d58c.webp",
+      "bytes": 298764,
+      "sha256": "8cf43e0eb041d58c9b8ed615032d50d19411c0973b71a1b17ae15fd08a548aee"
+    },
+    {
+      "path": "assets/penpot/93583abe5e10f8f6.png",
+      "bytes": 1102049,
+      "sha256": "93583abe5e10f8f63baa004688af5848ded081aeea2d76f89c67cd8053ce9121"
+    },
+    {
+      "path": "assets/penpot/b6dd6133802447f7.js",
+      "bytes": 4065,
+      "sha256": "b6dd6133802447f7978fbb0064148a0005d24ea9e1a1b94d22a5198675a4db3b"
+    },
+    {
+      "path": "assets/penpot/d431a3373841846c.js",
+      "bytes": 4688,
+      "sha256": "d431a3373841846ce1812cb7326213829fb0001bf4e7dc92bb0ac75aeaab8524"
+    },
+    {
+      "path": "assets/penpot/eb749bbeabf79a63.js",
+      "bytes": 4065,
+      "sha256": "eb749bbeabf79a63a5835895ef00705b94fb2a1a8ba52788f212769ac730209e"
+    },
+    {
+      "path": "assets/penpot/f362c2617837df1b.png",
+      "bytes": 1415146,
+      "sha256": "f362c2617837df1bd1b889a28e363d3095b380ece177dee5b1cac398306f7c57"
+    },
+    {
+      "path": "assets/penpot/manifest.json",
+      "bytes": 3389,
+      "sha256": "c43f464510f5c05eadd2b067f4c3fc22753b39eb9b53e31064ae57aae1443fe4"
+    },
+    {
+      "path": "assets/plant.png",
+      "bytes": 165,
+      "sha256": "b602b2c57c51f194bd506e84bd4e4f23d2bdb4a3cf7bed4dee54f1760de0552f"
+    },
+    {
+      "path": "boot.js",
+      "bytes": 4666,
+      "sha256": "5b9ff978ff4317d2ad2c964bb632a464804d20ce27ec25db6020e0e433bc3572"
+    },
+    {
+      "path": "design-data.js",
+      "bytes": 199340,
+      "sha256": "64d1485a398ca0d8f5300e451bac064e31e968edbfc035ee3ebf84c61cca7238"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1438,
+      "sha256": "d88190734be5e057ebd4153403aad62078714ecef3cb3bcf9310b1d9373616da"
+    },
+    {
+      "path": "preview.css",
+      "bytes": 4288,
+      "sha256": "5c96bb903ec6d51c1743df5aa24bccfabfec7fb222914910864b5376e0d8fdcb"
+    },
+    {
+      "path": "preview.js",
+      "bytes": 17610,
+      "sha256": "227d76dcfe490f99a90b1f31dac50d169812f2ed15c667e4353395ebba0cb92c"
+    }
+  ]
+}

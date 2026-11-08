@@ -1,0 +1,111 @@
+{
+  "source_sha256": "bb8b7cc3609fe105a6839abb73be43d39fb87d81ae7861c6416a10dfd15cc7aa",
+  "screens": 25,
+  "assets": {
+    "6cba65f8299e5005.png": {
+      "name": "温馨像素风夜间书桌角落",
+      "bytes": 1359290,
+      "source_id": "d3aee43a-8d21-8092-8008-e9de60006c68"
+    },
+    "75ea647dbe8c1cff.png": {
+      "name": "可爱像素风小狗头像",
+      "bytes": 794914,
+      "source_id": "3681d377-bc58-8110-8008-e9e18a714ce4"
+    },
+    "875d859f5184daf9.png": {
+      "name": "复古像素风对话框",
+      "bytes": 1321735,
+      "source_id": "3681d377-bc58-8110-8008-e9e09a992b01"
+    },
+    "f362c2617837df1b.png": {
+      "name": "等待中的像素小狗",
+      "bytes": 1415146,
+      "source_id": "124ca123-b2be-80ce-8008-e9dd213c0201"
+    },
+    "24547250f8581541.png": {
+      "name": "复古像素奶油按钮",
+      "bytes": 650834,
+      "source_id": "3681d377-bc58-8110-8008-e9de7be9a9de"
+    },
+    "52adeca33152b7b7.png": {
+      "name": "dog_001-transparent",
+      "bytes": 976922,
+      "source_id": "3681d377-bc58-8110-8008-e9ed91639aa1"
+    },
+    "60d45bec9bd11102.png": {
+      "name": "dog_005-transparent",
+      "bytes": 1060201,
+      "source_id": "3681d377-bc58-8110-8008-e9eeab16b26a"
+    },
+    "5e3162dfb37c7b80.png": {
+      "name": "dog_007-transparent",
+      "bytes": 936110,
+      "source_id": "124ca123-b2be-80ce-8008-e9ef77b696d2"
+    },
+    "0c33d264e43481bc.png": {
+      "name": "生气女孩敲哭狗狗",
+      "bytes": 1166180,
+      "source_id": "d3aee43a-8d21-8092-8008-e9ef1f065468"
+    },
+    "93583abe5e10f8f6.png": {
+      "name": "等待中的像素小狗",
+      "bytes": 1102049,
+      "source_id": "124ca123-b2be-80ce-8008-e9dd213c0201",
+      "lossless_source": "f362c2617837df1b.png"
+    },
+    "3ccf7e64b206e7ec.png": {
+      "name": "复古像素奶油按钮",
+      "bytes": 426299,
+      "source_id": "3681d377-bc58-8110-8008-e9de7be9a9de",
+      "lossless_source": "24547250f8581541.png"
+    },
+    "360b9759eb1d8f25.gif": {
+      "name": "像素风循环挥拳小剧场",
+      "bytes": 412844,
+      "mtype": "image/gif",
+      "source": "用户 FE-015 附件，原始字节不变"
+    },
+    "8cf43e0eb041d58c.webp": {
+      "name": "复古像素奶油按钮",
+      "bytes": 298764,
+      "mtype": "image/webp",
+      "lossless_source": "3ccf7e64b206e7ec.png"
+    },
+    "0e8f7e6801f88c71.webp": {
+      "name": "温馨像素风夜间书桌角落",
+      "bytes": 886536,
+      "mtype": "image/webp",
+      "lossless_source": "6cba65f8299e5005.png"
+    },
+    "66856956e4198448.js": {
+      "name": "FE-017 game runtime",
+      "bytes": 17510,
+      "mtype": "text/javascript; charset=utf-8"
+    },
+    "eb749bbeabf79a63.js": {
+      "name": "FE-017 boot loader",
+      "bytes": 4065,
+      "mtype": "text/javascript; charset=utf-8"
+    },
+    "5c96bb903ec6d51c.css": {
+      "name": "FE-017 styles",
+      "bytes": 4288,
+      "mtype": "text/css; charset=utf-8"
+    },
+    "227d76dcfe490f99.js": {
+      "name": "FE-017 game runtime",
+      "bytes": 17610,
+      "mtype": "text/javascript; charset=utf-8"
+    },
+    "b6dd6133802447f7.js": {
+      "name": "FE-017 boot loader",
+      "bytes": 4065,
+      "mtype": "text/javascript; charset=utf-8"
+    },
+    "d431a3373841846c.js": {
+      "name": "FE-017 boot loader",
+      "bytes": 4688,
+      "mtype": "text/javascript; charset=utf-8"
+    }
+  }
+}

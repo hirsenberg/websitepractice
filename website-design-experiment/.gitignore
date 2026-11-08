@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.sqlite*
+*.db
+*.key
+*.pem
+*.age
+.venv/
+node_modules/
+logs/
+__pycache__/

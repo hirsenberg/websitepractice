@@ -1,0 +1,156 @@
+{
+  "source_filename": "codex-clipboard-d688df85-2c5c-4191-915e-1399c5e62467.png",
+  "source_sha256": "4e794d3bbbfc1618625ecabdd45a7e27d4861211c18eb63d2be6b0d22c1a7e45",
+  "source_size": [
+    1254,
+    1254
+  ],
+  "asset_version": "v1",
+  "method": "lossless RGB crop; original background and labels retained",
+  "expressions": [
+    {
+      "expression_id": "dog_001",
+      "label": "默认／开心",
+      "file": "dog_001.png",
+      "crop_box": [
+        18,
+        18,
+        418,
+        418
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "815bade17c352e66b9c40e2fda7bcb5a827cbd091afe3bdba0fe0909f2fe050e"
+    },
+    {
+      "expression_id": "dog_002",
+      "label": "眨眼",
+      "file": "dog_002.png",
+      "crop_box": [
+        418,
+        18,
+        818,
+        418
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "b828469acd3e05b420286f33221f0ffde33d75175c9fd2324951f5e9ef577b5c"
+    },
+    {
+      "expression_id": "dog_003",
+      "label": "大笑",
+      "file": "dog_003.png",
+      "crop_box": [
+        836,
+        18,
+        1236,
+        418
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "ff00aac08517a9e72367de96200b072dd82868e8ac6d5f57bab6d58472925727"
+    },
+    {
+      "expression_id": "dog_004",
+      "label": "惊讶",
+      "file": "dog_004.png",
+      "crop_box": [
+        18,
+        418,
+        418,
+        818
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "2d9b8adbda43dd411cb904c7e51fe952a794e51ab67fa80e69c459f7df76abee"
+    },
+    {
+      "expression_id": "dog_005",
+      "label": "疑惑",
+      "file": "dog_005.png",
+      "crop_box": [
+        418,
+        418,
+        818,
+        818
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "f29b0281c448978d03074494dd65fb3b1103e4aa680799a48bf0f396eee5fccb"
+    },
+    {
+      "expression_id": "dog_006",
+      "label": "得意",
+      "file": "dog_006.png",
+      "crop_box": [
+        836,
+        418,
+        1236,
+        818
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "7ddf3c8300c0921ac4cb6eb7947a770386b50d342f0fa7769d679c404944d343"
+    },
+    {
+      "expression_id": "dog_007",
+      "label": "难过",
+      "file": "dog_007.png",
+      "crop_box": [
+        18,
+        818,
+        418,
+        1218
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "f6e53375818d102cf152e934dec26fef71b528328cb94b34985003708bd15036"
+    },
+    {
+      "expression_id": "dog_008",
+      "label": "生气",
+      "file": "dog_008.png",
+      "crop_box": [
+        418,
+        818,
+        818,
+        1218
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "c6e2f64ea01f81ed66c7e1f0017a8c778992911fb51814e11b027ddcc3c5824c"
+    },
+    {
+      "expression_id": "dog_009",
+      "label": "睡觉",
+      "file": "dog_009.png",
+      "crop_box": [
+        836,
+        818,
+        1236,
+        1218
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "sha256": "087d953477173d17b336c8401136ebc7bcc3c22acd50742df41d06128916b6ef"
+    }
+  ]
+}
