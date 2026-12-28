@@ -2,8 +2,7 @@
   'use strict';
   const bootAttempt = document.currentScript?.dataset.bootAttempt;
   if (bootAttempt && bootAttempt !== String(window.MEMO_BOOT_ATTEMPT)) return;
-  // The archive's native prototype graph is data, never executable code.
-  // Existing API client and consent implementation remain untouched and unconnected here.
+  // Load the remaining story only when it is needed.
   let design = {"initial":"a088dd70-0e08-803c-8008-e9dbb83d5c3e","screens":{"a088dd70-0e08-803c-8008-e9dbb83d5c3e":{"name":"初始画面","nodes":[{"type":"rect","name":"等待中的像素小狗","id":"a088dd70-0e08-803c-8008-e9dd2470e3ae","x":0,"y":77,"w":393,"h":698,"fills":[{"fillOpacity":1,"fillImage":{"width":941,"height":1672,"mtype":"image/png","id":"124ca123-b2be-80ce-8008-e9dd213c0201","keepAspectRatio":true,"url":"assets/penpot/f362c2617837df1b.png"}}],"strokes":[],"clip":false,"children":[]},{"type":"group","name":"Group","id":"a088dd70-0e08-803c-8008-e9dfa6ab5578","x":9,"y":650,"w":375,"h":81,"fills":[],"strokes":[],"clip":false,"action":{"type":"navigate","to":"a088dd70-0e08-803c-8008-e9de0c6fc8fd"},"children":[{"type":"rect","name":"复古像素奶油按钮","id":"a088dd70-0e08-803c-8008-e9de7f193736","x":0,"y":0,"w":375,"h":81,"fills":[{"fillOpacity":1,"fillImage":{"width":2172,"height":724,"mtype":"image/png","id":"3681d377-bc58-8110-8008-e9de7be9a9de","keepAspectRatio":true,"transform":{"x":0,"y":-0.27745627533848316,"width":1,"height":1.531890979885921},"url":"assets/penpot/24547250f8581541.png"}}],"strokes":[],"clip":false,"action":{"type":"navigate","to":"a088dd70-0e08-803c-8008-e9de0c6fc8fd"},"children":[]},{"type":"text","name":"START","id":"a088dd70-0e08-803c-8008-e9deec25be14","x":81,"y":21,"w":213,"h":44,"fills":[],"strokes":[],"clip":false,"text":"START","textStyle":{"fontSize":"36","fontFamily":"Stalinist One","fontWeight":"400","lineHeight":"1.2","textAlign":"left","fills":[{"fillColor":"#8f4b42","fillOpacity":1}],"textTransform":"uppercase"},"valign":"top","action":{"type":"navigate","to":"a088dd70-0e08-803c-8008-e9de0c6fc8fd"},"children":[]}]}]}}};
   const imageUrls = {"assets/penpot/f362c2617837df1b.png": "assets/bedroom.8fddc939433c8981.webp", "assets/penpot/24547250f8581541.png": "assets/penpot/8cf43e0eb041d58c.webp"};
   imageUrls["assets/penpot/6cba65f8299e5005.png"] = "assets/penpot/0e8f7e6801f88c71.webp";
@@ -13,7 +12,17 @@
     designLoading = new Promise((resolve, reject) => {
       const script = document.createElement("script");
       script.src = "design-data.js";
-      script.onload = () => { design = window.MEMO_DESIGN; resolve(); };
+      script.onload = () => {
+        const next = window.MEMO_DESIGN;
+        if (!next?.screens?.[next.initial]) {
+          script.remove();
+          designLoading = null;
+          reject(new Error('Invalid story data'));
+          return;
+        }
+        design = next;
+        resolve();
+      };
       script.onerror = () => { script.remove(); designLoading = null; reject(new Error("Design data unavailable")); };
       document.head.append(script);
     });
@@ -41,8 +50,29 @@
   }
   function updateButtonAvailability() {
     board.querySelectorAll('button').forEach(button => {
+      if (!button.dataset.uiAction) return;
       button.disabled = transitioning || (button.dataset.uiAction === 'prev-screen' && history.length === 0) || (button.dataset.gifGate === 'true' && !gifSession?.ready);
     });
+  }
+  function showStoryLoadError(retryAction) {
+    board.querySelector('.story-error')?.remove();
+    const panel = document.createElement('div');
+    panel.className = 'story-error';
+    panel.setAttribute('role', 'alert');
+    const message = document.createElement('p');
+    message.textContent = '剧情加载失败，请重试。';
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.className = 'story-control';
+    retry.textContent = '重新加载剧情';
+    retry.addEventListener('click', () => {
+      if (transitioning) return;
+      panel.remove();
+      retryAction();
+    });
+    panel.append(message, retry);
+    board.append(panel);
+    retry.focus();
   }
   function fit() {
     const scale = Math.min(viewport.clientWidth / 393, viewport.clientHeight / 852);
@@ -84,7 +114,10 @@
         if (node.action.to && !design.screens[node.action.to]) {
           board.setAttribute('aria-busy', 'true');
           try { await loadDesign(); }
-          catch { return; }
+          catch {
+            showStoryLoadError(() => act(node, sourceRevision));
+            return;
+          }
           finally { board.removeAttribute('aria-busy'); }
         }
         history.push(snapshot());
@@ -95,6 +128,7 @@
         screenState = structuredClone(design.screens[current]);
       }
       render();
+      board.focus({preventScroll: true});
     } finally {
       // One accepted operation per short tap burst; later deliberate taps still undo.
       setTimeout(() => { transitioning = false; updateButtonAvailability(); }, 180);
@@ -306,6 +340,16 @@
     board.setAttribute('aria-label', screen.name);
     const covered = screen.nodes.filter(n => n?.action && n.type !== 'text');
     appendLayers(board, screen.nodes, covered);
+    if (current !== design.initial && !board.querySelector('button[data-ui-action="navigate"]')) {
+      const restart = document.createElement('button');
+      restart.type = 'button';
+      restart.className = 'story-control story-restart';
+      restart.dataset.uiAction = 'restart';
+      restart.textContent = '重新开始';
+      const sourceRevision = renderRevision;
+      restart.addEventListener('click', () => act({action: {type: 'restart'}}, sourceRevision));
+      board.append(restart);
+    }
     startGif();
     // Announce the current passage without turning text or options into bitmap artwork.
     board.setAttribute('aria-live', 'polite');

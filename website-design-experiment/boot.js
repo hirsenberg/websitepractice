@@ -10,7 +10,7 @@
   let ready = false;
   let controller;
   let preparedGame;
-  const RUNTIME = '__RUNTIME__';
+  const RUNTIME = 'preview.js';
   function runtime(signal, attempt) {
     if (window.MEMO_GAME) return Promise.resolve(window.MEMO_GAME);
     return new Promise((resolve, reject) => {
@@ -70,7 +70,7 @@
   retry.addEventListener('click', event => { event.preventDefault(); if (!document.querySelector('#game-style').sheet) { location.reload(); return; } if (controller?.signal.aborted || !ready) prepare(); });
   start.addEventListener('click', () => {
     if (!ready || !preparedGame) return;
-    start.disabled = true; preparedGame.enter(); board.hidden = false; loader.hidden = true;
+    start.disabled = true; board.hidden = false; loader.hidden = true; preparedGame.enter(); board.focus({preventScroll:true});
     // Only a single likely-next background is warmed after entering; never the GIF.
     const warm = () => {
       if (navigator.connection?.saveData || /(^|-)2g$/.test(navigator.connection?.effectiveType || '')) return;
