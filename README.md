@@ -37,16 +37,3 @@ python -m http.server 8080 --bind 127.0.0.1
 浏览器打开 [http://127.0.0.1:8080/](http://127.0.0.1:8080/) 即可游玩。用 `node --test story.test.mjs` 检查剧情可达性与入口配置。
 
 更多实现细节见[项目目录](website-design-experiment/)。
-
-## 游戏 Demo ·《跨界行者：夜里响的铃》
-
-你扮演刚到地府上班的秦诌，去青石镇查一只半夜会响的铃。这是用 Godot 做的试玩关卡。
-
-**我怎么设计这段调查**
-
-- 白天先听沈娘子怎么说，再翻旧客簿，挑一条证据当面问她。
-- 晚上让白天查到的线索派上用场。玩家要自己认出门外的人，选错了可以重试。
-
-| 在地府接委托 | 在镇上出示证据 | 夜里辨认来人 |
-| --- | --- | --- |
-| ![地府档案房的开场对话](docs/screenshots/kuajie-assignment.png) | ![从证词和旧客簿里选一条证据](docs/screenshots/kuajie-evidence.png) | ![在客栈后院选择证据辨认门外的人](docs/screenshots/kuajie-night.png) |
