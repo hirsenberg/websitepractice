@@ -123,7 +123,7 @@
         history.push(snapshot());
         if (current === design.initial) excluded.clear();
         const option = node.name.split(' / ').at(-1);
-        if (design.screens[current].name.startsWith('身份选择') && ['jxy', 'yxj', 'xyj'].includes(option)) excluded.add(option);
+        if (design.screens[current].name.startsWith('身份选择') && ['小明', '小红', '小丽'].includes(option)) excluded.add(option);
         current = identityTarget(node.action.to);
         screenState = structuredClone(design.screens[current]);
       }
