@@ -10,18 +10,18 @@ Use a local static HTTP server so scripts, image loading and GIF progress work c
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Run this command from the repository root, then open http://127.0.0.1:8080/ in your browser. No npm install, build step, account, API server or database is required. Opening index.html directly with file:// is not recommended.
+Run this command from the `website-design-experiment` directory, then open http://127.0.0.1:8080/ in your browser. No npm install, build step, account, API server or database is required. Opening index.html directly with file:// is not recommended.
 
 ## Contents
 
 - index.html: current entry page and startup loader references.
 - preview.css / preview.js: editable presentation and local story behavior.
-- boot.js: source loader template; the entry page uses a generated, fingerprinted loader in assets/penpot/.
+- boot.js: startup loader used by the entry page.
 - design-data.js: story screens and navigation data, loaded when needed.
 - assets/: supplied artwork, optimized images, GIF and fingerprinted runtime assets. The nine dog expression crops and their mapping are retained under assets/dog/; they are reusable assets, not automatically activated by this export.
 - EXPORT_MANIFEST.json: exported source-file sizes and SHA-256 checksums.
 
-The snapshot preserves the existing visuals, Chinese dialogue, branching, image/GIF loading and touch behavior. Fingerprinted runtime files are included intentionally; changing only preview.js or boot.js does not automatically update the fingerprinted copies used by index.html. Rebuild/update those references when developing further.
+The snapshot preserves the existing visuals, Chinese dialogue, branching, image/GIF loading and touch behavior. The entry page loads the editable source files directly. The historical fingerprinted runtime files and export manifest are retained as part of the original snapshot.
 
 ## Data and privacy
 
